@@ -1,6 +1,6 @@
 # Hi, I'm Ali Ramzi 👋
 
-**Electrical & embedded engineer who also ships software.** B.Sc. Electrical and Electronics Engineering, Ferdowsi University of Mashhad.
+**Electrical & embedded engineer who also ships software.** B.Sc. student in Electrical and Electronics Engineering at Ferdowsi University of Mashhad.
 I work where hardware meets code: firmware and boards on one side, desktop tools, bots and automation on the other.
 
 - 🔌 **Embedded & electronics** — microcontrollers (STM32 / Keil), PCB design (Altium), circuit simulation (Proteus), board-level repair
