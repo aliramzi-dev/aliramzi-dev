@@ -18,7 +18,10 @@ I work where hardware meets code: firmware and boards on one side, desktop tools
 
 ## Featured
 
-- 🌐 [**Gardesh**](https://aliramzi-dev.github.io) — warehouse software, consulting and process automation
+- ✒️ [**InkTether**](https://github.com/aliramzi-dev/InkTether) — turns a Samsung Galaxy tablet or phone with S Pen into a pressure-sensitive pen tablet for Windows, over USB or Wi-Fi
+- 🖐️ [**GestureControl**](https://github.com/aliramzi-dev/GestureControl) — control Windows, PowerPoint and Samsung Notes with hand gestures, offline, from a webcam or a phone camera
+- 🏝️ [**Dynamic**](https://github.com/aliramzi-dev/dynamic-island) — a Dynamic Island for Windows: clock, quick settings and live notification pills at the top of the screen
+- 🗂️ [**Islet**](https://github.com/aliramzi-dev/Islet) — notes, tasks, calendar and timer widgets for Windows and Android, synced through a shared folder- 🌐 [**Gardesh**](https://aliramzi-dev.github.io) — warehouse software, consulting and process automation
 - 📚 [**hum-and-field-notes**](https://github.com/aliramzi-dev/hum-and-field-notes) — free lecture notes and practice problems from the channel
 
 ## Toolbox
