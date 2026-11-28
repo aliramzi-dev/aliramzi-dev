@@ -27,4 +27,4 @@ I work where hardware meets code: firmware and boards on one side, desktop tools
 
 ## Contact
 
-📺 [YouTube — Hum & Field](https://www.youtube.com/@HumAndField) · 🌐 [aliramzi-dev.github.io](https://aliramzi-dev.github.io)
+📧 [ar46488@gmail.com](mailto:ar46488@gmail.com) · ✈️ [Telegram @ar46488](https://t.me/ar46488) · 📺 [YouTube — Hum & Field](https://www.youtube.com/@HumAndField) · 🌐 [aliramzi-dev.github.io](https://aliramzi-dev.github.io)
